@@ -5,21 +5,21 @@
 class Ryvn < Formula
   desc "Deploy to any customer cloud via a single control plane"
   homepage "https://ryvn.ai/"
-  version "1.531.0"
+  version "1.532.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ryvn-technologies/ryvn-cli-release/releases/download/v1.531.0/ryvn-cli-release_Darwin_x86_64.tar.gz"
-      sha256 "b2a69f3c107bfe36a14ebdec02577a034cd2ef7de0948870ce961ede8acc8a30"
+      url "https://github.com/ryvn-technologies/ryvn-cli-release/releases/download/v1.532.0/ryvn-cli-release_Darwin_x86_64.tar.gz"
+      sha256 "5841f05dd9a6d1881c5d65c74e98e6fb6574ab6ef004bbb4873a92687257d35f"
 
       define_method(:install) do
         bin.install "ryvn"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ryvn-technologies/ryvn-cli-release/releases/download/v1.531.0/ryvn-cli-release_Darwin_arm64.tar.gz"
-      sha256 "aadffc39a4e1b59002c999d2523735ed895333b7bccc642da98353820829a06b"
+      url "https://github.com/ryvn-technologies/ryvn-cli-release/releases/download/v1.532.0/ryvn-cli-release_Darwin_arm64.tar.gz"
+      sha256 "15b93659381e53332fb718af5700c8208f41eb400850cc47781fcd86471ba22b"
 
       define_method(:install) do
         bin.install "ryvn"
@@ -29,15 +29,15 @@ class Ryvn < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ryvn-technologies/ryvn-cli-release/releases/download/v1.531.0/ryvn-cli-release_Linux_x86_64.tar.gz"
-      sha256 "0820a0cc0f2ba4f498dcb4bd595023bbc3e11295812e94c381e5174011242f19"
+      url "https://github.com/ryvn-technologies/ryvn-cli-release/releases/download/v1.532.0/ryvn-cli-release_Linux_x86_64.tar.gz"
+      sha256 "f50da0db602ff95ab862e66e0289bfa95cf090371bf72ac949b85e76fca5dbf5"
       define_method(:install) do
         bin.install "ryvn"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ryvn-technologies/ryvn-cli-release/releases/download/v1.531.0/ryvn-cli-release_Linux_arm64.tar.gz"
-      sha256 "bdb3ca65b47532e8a9e0eb56f16d97369450491639b15918e1087546780a9d4b"
+      url "https://github.com/ryvn-technologies/ryvn-cli-release/releases/download/v1.532.0/ryvn-cli-release_Linux_arm64.tar.gz"
+      sha256 "44395641134ba766e0e23fe3325da01bf47a77fc5b8b5ebf5fad2734e754b2a8"
       define_method(:install) do
         bin.install "ryvn"
       end
